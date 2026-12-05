@@ -11,5 +11,6 @@ builder.Services.AddSingleton<ICargadorDimension, CargadorDimCliente>();
 builder.Services.AddSingleton<ICargadorDimension, CargadorDimCategoria>();
 builder.Services.AddSingleton<ICargadorDimension, CargadorDimProducto>();
 builder.Services.AddSingleton<ICargadorDimension, CargadorDimMetodoPago>();
+builder.Services.AddSingleton<ICargadorDimension, CargadorFactVentas>();
 builder.Services.AddHostedService<Worker>();
 builder.Build().Run();

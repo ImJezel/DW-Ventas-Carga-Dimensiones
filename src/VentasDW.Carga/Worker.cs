@@ -11,7 +11,7 @@ public sealed class Worker(IEnumerable<ICargadorDimension> cargadores, BaseDatos
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
         var total = Stopwatch.StartNew();
-        log.LogInformation("=== Carga de dimensiones DW_Ventas_Jezel ===");
+        log.LogInformation("=== Carga de dimensiones y hechos DW_Ventas_Jezel ===");
         foreach (var c in cargadores.OrderBy(c => c.Orden))
         {
             var inicio = DateTime.Now;

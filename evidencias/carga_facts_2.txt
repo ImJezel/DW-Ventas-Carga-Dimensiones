@@ -1,0 +1,16 @@
+﻿info: VentasDW.Carga.Worker[0]
+      === Carga de dimensiones y hechos DW_Ventas_Jezel ===
+info: VentasDW.Carga.Worker[0]
+      DimFecha       leídas  1096 | insertadas     0 | actualizadas    0 | descartadas   0 | 339 ms
+info: VentasDW.Carga.Worker[0]
+      DimCliente     leídas   500 | insertadas     0 | actualizadas    0 | descartadas   0 | 81 ms
+info: VentasDW.Carga.Worker[0]
+      DimCategoria   leídas     5 | insertadas     0 | actualizadas    0 | descartadas   0 | 18 ms
+info: VentasDW.Carga.Worker[0]
+      DimProducto    leídas   200 | insertadas     0 | actualizadas    0 | descartadas   0 | 22 ms
+info: VentasDW.Carga.Worker[0]
+      DimMetodoPago  leídas     3 | insertadas     0 | actualizadas    0 | descartadas   0 | 12 ms
+info: VentasDW.Carga.Worker[0]
+      FactVentas     leídas  1000 | insertadas     0 | actualizadas    0 | descartadas   0 | 62 ms
+info: VentasDW.Carga.Worker[0]
+      Carga terminada en 547 ms

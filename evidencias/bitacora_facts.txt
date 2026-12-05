@@ -1,0 +1,6 @@
+﻿IdBitacora Dimension Leidas Insertadas Actualizadas Descartadas Inicio Fin Estado Mensaje
+---------- --------- ------ ---------- ------------ ----------- ------ --- ------ -------
+16 FactVentas 1000 1000 0 0 2026-12-04 23:38:32.190 2026-12-04 23:38:32.281 OK NULL
+22 FactVentas 1000 0 0 0 2026-12-04 23:38:38.840 2026-12-04 23:38:38.902 OK NULL
+
+(2 rows affected)
